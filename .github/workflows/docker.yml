@@ -104,7 +104,7 @@ jobs:
             latest=false
           images: |
             name=ghcr.io/${{ github.repository }}
-            name=tensorchord/cloudnative-vectorchord
+            name=sileniumdev/cloudnative-vectorchord
           tags: |
             type=raw,value=${{ matrix.cnpg }}-${{ matrix.vectorchord }},enable=${{ steps.should-release.outputs.result }}
             type=raw,value=${{ steps.version.outputs.pg_major }}-${{ matrix.vectorchord }},enable=${{ steps.should-release.outputs.result }}
